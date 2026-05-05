@@ -47,3 +47,6 @@ Kullanıcı adı: admin
 
 Bu proje Nesne Yönelimli Programlama (OOP) kullanılarak geliştirilmiştir. Kalıtım (inheritance), encapsulation ve modüler sistem tasarımı uygulanmıştır.
 
+
+GitHub Proje Linki:
+https://github.com/borangozubuyuk/OgrenciBilgiSistemi.git
